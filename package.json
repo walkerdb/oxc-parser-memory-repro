@@ -1,0 +1,15 @@
+{
+	"name": "oxc-parser-memory-repro",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Repro: oxc-parser parseSync retains native memory unboundedly in synchronous loops",
+	"scripts": {
+		"repro:sync": "node repro.mjs sync",
+		"repro:gc": "node --expose-gc repro.mjs gc",
+		"repro:yield": "node repro.mjs yield"
+	},
+	"dependencies": {
+		"oxc-parser": "0.139.0"
+	}
+}
